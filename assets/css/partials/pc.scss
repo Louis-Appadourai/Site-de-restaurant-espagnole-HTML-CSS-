@@ -1,0 +1,62 @@
+@media screen and (min-width: 1024px) {
+    .pc {
+        display: flex;
+        img {
+            width: 100%;
+        }
+        div{
+            width:49%;
+        }
+    }
+    .pc2{
+        display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    }
+    .flex-1{
+        display:flex;
+    }
+    .pc3{
+        width:49%;
+        margin-right:2%;
+    }
+    .pc4{
+        width:49%;
+        margin-left:2%;
+    }
+    header {
+        .navbar {
+            .burger {
+                display: none;
+            }
+
+            .menu {
+                display: flex;
+                position: static;
+                flex-direction: row;
+                padding: 0;
+
+                li a {
+                    padding: 10px;
+                }
+            }
+        }
+    }
+    .grid-footer {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+    .div3 {
+        grid-column: span 2 / span 2;
+    }
+
+    .div4 {
+        grid-row-start: 3;
+    }
+
+    .div5 {
+        grid-row-start: 3;
+    }
+
+}

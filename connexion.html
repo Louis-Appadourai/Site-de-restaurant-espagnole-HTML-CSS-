@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connexion – El Filipinas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body class="page-connexion medievalsharp-regular">
+<header class="header">
+        <a href="index.html">
+                <img src="assets/images/filipinas.png" alt="Logo-filipinas" class="logo">
+            </a>
+
+        <nav class="navbar">
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="burger">☰</label>
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="commande.html">Commande</a></li>
+                <li><a href="panier.html">Panier</a></li>
+                <li><a href="a-propos.html">A propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="connexion.html" class="connection">Se Connecter</a></li>
+            </ul>
+        </nav>
+    </header>
+  <!-- 🌅 Bannière -->
+  <section class="banniere-connexion">
+    <div class="overlay">
+      <h1>Bienvenue chez <span>El Filipinas</span></h1>
+      <p>Connectez-vous pour réserver, commander ou profiter de nos offres exclusives !</p>
+    </div>
+  </section>
+
+  <!-- 🔐 Connexion + Inscription -->
+  <main class="connexion-container">
+
+    <!-- Connexion -->
+    <div class="form-card connexion">
+      <h2><i class="fa-solid fa-right-to-bracket"></i> Connexion</h2>
+      <form>
+        <input type="email" placeholder="Adresse email *" required>
+        <input type="password" placeholder="Mot de passe *" required>
+        <label><input type="checkbox"> Afficher le mot de passe</label>
+        <label><input type="checkbox"> Se souvenir de moi</label>
+        <a href="#" class="mot-passe">Mot de passe oublié ?</a>
+
+        <button type="submit" class="btn rouge">Se connecter</button>
+
+        <p class="divider"><span>ou</span></p>
+
+        <div class="social-login">
+          <a href="#" class="google"><i class="fa-brands fa-google"></i></a>
+          <a href="#" class="facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="apple"><i class="fa-brands fa-apple"></i></a>
+        </div>
+
+        <a href="#" class="invite">Continuer sans compte</a>
+        <p class="secure"><i class="fa-solid fa-lock"></i> Connexion sécurisée SSL</p>
+      </form>
+    </div>
+
+    <!-- Inscription -->
+    <div class="form-card inscription">
+      <h2><i class="fa-solid fa-user-plus"></i> Créer un compte</h2>
+      <form>
+        <input type="text" placeholder="Prénom *" required>
+        <input type="text" placeholder="Nom *" required>
+        <input type="email" placeholder="Adresse email *" required>
+        <input type="tel" placeholder="Téléphone *">
+        <input type="password" placeholder="Mot de passe *" required>
+        <input type="password" placeholder="Confirmez le mot de passe *" required>
+
+        <select required>
+          <option value="">Vous êtes… *</option>
+          <option>Client régulier</option>
+          <option>Touriste</option>
+          <option>Groupe</option>
+          <option>Autre</option>
+        </select>
+
+        <fieldset class="preferences">
+          <legend>Préférences de contact</legend>
+          <label><input type="checkbox"> Email</label>
+          <label><input type="checkbox"> SMS</label>
+          <label><input type="checkbox"> WhatsApp</label>
+        </fieldset>
+
+        <label><input type="checkbox" required> J’accepte la <a href="#">politique de confidentialité</a></label>
+        <label><input type="checkbox"> Je souhaite recevoir des offres personnalisées 💌</label>
+
+        <button type="submit" class="btn or">Créer mon compte</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- ⭐ Avantages -->
+  <section class="avantages">
+    <h2>Pourquoi rejoindre El Filipinas ?</h2>
+    <div class="cards">
+      <article>
+        <i class="fa-solid fa-utensils"></i>
+        <h3>Réservation express</h3>
+        <p>Réservez votre table en un clic avec votre compte membre.</p>
+      </article>
+      <article>
+        <i class="fa-solid fa-gift"></i>
+        <h3>Avantages exclusifs</h3>
+        <p>Profitez de réductions et d’invitations à nos soirées tapas !</p>
+      </article>
+      <article>
+        <i class="fa-solid fa-music"></i>
+        <h3>Événements privés</h3>
+        <p>Rejoignez nos soirées flamenco et dégustations spéciales.</p>
+      </article>
+    </div>
+    <blockquote>
+      “Chez El Filipinas, la convivialité commence dès la connexion.” 🌶️
+    </blockquote>
+  </section>
+
+  <!-- 📞 Besoin d’aide -->
+  <section class="aide">
+    <h2>Besoin d’aide ?</h2>
+    <p>📞 Appelez-nous au <strong>01 55 93 48 61</strong></p>
+    <p>💬 Chattez avec nous sur <strong>WhatsApp</strong></p>
+    <p>📧 support@elfilipinas.com</p>
+  </section>
+<footer>
+        <section class="grid-footer">
+            <article class="marge-top">
+                <h3>Infos pratiques</h3>
+                <div>
+                    <div>
+                        <h4>Cuisine</h4>
+                        <p>Espagnole, Fait maison, Produits frais</p>
+                    </div>
+                    <div>
+                        <h4>Type de restaurant</h4>
+                        <p>Bar Restaurant & Tapas, Cuisine espagnole</p>
+                    </div>
+                    <div>
+                        <h4>Services</h4>
+                        <p>Privatisation, Anniversaires, Terrasse</p>
+                    </div>
+                    <div>
+                        <h4>Moyens de paiement</h4>
+                        <p>
+                            Apple Pay, Paiement Sans Contact, Eurocard/Mastercard, Titres restaurant, Espèces, Visa, Chèques Vacances, American Express, Carte Bleue
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="marge-top">
+                <h3>Horaires</h3>
+                <h4>Lun - Dim</h4>
+                <p>10h00 - 01h00</p>
+            </article>
+
+            <article class="div3" >
+                <h3>Accès / Contact</h3>
+                <p>C. los Arzobispos, 12, 39520 Comillas, Cantabria, Espagne</p>
+                <p></p>
+                <p><a href="#" class="btn">Nous contacter</a></p>
+            </article>
+
+            <article class="div4" >
+                <h3>Newsletter</h3>
+                <p>
+                    Inscrivez-vous à notre lettre d'information pour recevoir des communications personnalisées et des offres marketing par courriel.
+                </p>
+                <a href="#btn" class="btn">S'abonner</a>
+            </article>
+
+            <article class="div5" >
+                <h3>Où nous trouver ?</h3>
+                <iframe src="https://www.google.com/maps/embed?pb=!3m2!1sfr!2sfr!4v1760891883652!5m2!1sfr!2sfr!6m8!1m7!1sKD6XguWe5vDUaoIRCntZrA!2m2!1d43.3854830947056!2d-4.292002207073814!3f339.27752193604505!4f-13.342673973773714!5f0.40735613281349065" width="600" height="450"
+                    style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+            </article>
+        </section>
+    </footer>
+</body>
+</html>
